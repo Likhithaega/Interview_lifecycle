@@ -55,7 +55,7 @@ def load_settings() -> Settings:
     key = os.environ.get("LLM_API_KEY", "").strip()
 
     if not base and groq:
-        base, model, key = "https://api.groq.com/openai/v1", model or "llama-3.1-8b-instant", groq
+        base, model, key = "https://api.groq.com/openai/v1", model or "openai/gpt-oss-20b", groq
     elif not base and gemini:
         base = "https://generativelanguage.googleapis.com/v1beta/openai/"
         model = model or "gemini-2.0-flash"

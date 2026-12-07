@@ -37,7 +37,13 @@ async def complete_json(system: str, user: str) -> dict:
         {"role": "system", "content": system},
         {"role": "user", "content": user},
     ]
-    payload = {"model": settings.model, "temperature": 0.2, "messages": messages, "response_format": {"type": "json_object"}}
+    payload = {
+        "model": settings.model,
+        "temperature": 0.2,
+        "max_tokens": 1500,
+        "messages": messages,
+        "response_format": {"type": "json_object"},
+    }
     try:
         async with httpx.AsyncClient(timeout=180) as client:
             response = await client.post(url, json=payload, headers=headers)
@@ -50,7 +56,10 @@ async def complete_json(system: str, user: str) -> dict:
                     f"The free LLM ({settings.provider}, model {settings.model}) returned {response.status_code}: {detail}"
                 )
             body = response.json()
-            content = body["choices"][0]["message"]["content"]
+            message = body["choices"][0]["message"]
+            content = (message.get("content") or "").strip()
+            if not content:
+                content = (message.get("reasoning") or "").strip()
     except LlmError:
         raise
     except (httpx.HTTPError, KeyError, IndexError, json.JSONDecodeError) as exc:
