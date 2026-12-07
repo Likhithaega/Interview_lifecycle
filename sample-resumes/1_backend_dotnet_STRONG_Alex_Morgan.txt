@@ -1,0 +1,26 @@
+Alex Morgan - Senior Backend Engineer
+alex.morgan@example.com | Hyderabad
+
+SUMMARY
+Backend engineer with 6 years of experience building payment and order APIs in C# and ASP.NET Core on Azure.
+
+EXPERIENCE
+Senior Software Engineer, FinPay Ltd (Jan 2021 - present)
+- Led the redesign of the payments REST API in ASP.NET Core, cutting p95 latency from 800ms to 220ms.
+- Moved nightly batch jobs to Azure Functions with Service Bus queues; failures dropped by 70%.
+- Tuned SQL Server queries and indexes for the reporting module (report time 40s to 6s).
+- Set up GitHub Actions CI/CD with xUnit unit and integration tests (80% coverage).
+- Mentored 3 junior engineers.
+
+Software Engineer, ShopWave (Jul 2018 - Mar 2020)
+- Built REST microservices in .NET Core for order management.
+- Containerised services with Docker and deployed to AKS.
+
+Career break (Apr 2020 - Dec 2020) - completed Azure certification.
+
+SKILLS
+C#, ASP.NET Core, REST, Microservices, SQL Server, Azure (App Service, Functions, Service Bus), Docker, Kubernetes, Kafka, xUnit, GitHub Actions
+
+EDUCATION
+B.Tech Computer Science, JNTU, 2018
+CERTIFICATION: AZ-204 Azure Developer Associate

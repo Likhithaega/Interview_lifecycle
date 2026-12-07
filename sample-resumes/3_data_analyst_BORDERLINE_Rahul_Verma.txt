@@ -1,0 +1,22 @@
+Rahul Verma - Junior Data Analyst
+rahul.verma@example.com | Pune
+
+SUMMARY
+Analyst with 1.5 years of experience in reporting and Excel, moving into SQL and BI.
+
+EXPERIENCE
+MIS Executive, QuickMart Retail (Mar 2023 - present)
+- Prepare weekly sales reports in Excel using pivot tables and VLOOKUP.
+- Write basic SQL SELECT queries with joins to pull store data.
+- Built 3 Power BI dashboards for regional managers (sales, stock, returns).
+- Present monthly numbers to the operations team.
+
+Intern - Data, CityBank (Jun 2022 - Dec 2022)
+- Cleaned customer datasets in Excel.
+
+SKILLS
+Excel (pivot tables, VLOOKUP), SQL (basic), Power BI, Python (learning pandas), PowerPoint
+
+EDUCATION
+B.Com, Pune University, 2022
+Online course: Google Data Analytics Certificate

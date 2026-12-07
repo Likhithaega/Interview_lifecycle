@@ -1,0 +1,21 @@
+Kiran Das - System Administrator
+kiran.das@example.com | Kolkata
+
+SUMMARY
+System administrator with 3 years of experience managing Windows servers and helpdesk support.
+
+EXPERIENCE
+System Administrator, MetroLogistics (Jan 2022 - present)
+- Manage 40 on-premise Windows Servers and Active Directory users.
+- Write PowerShell scripts to automate user creation and backups.
+- Handle helpdesk tickets for laptops, printers and VPN access.
+- Created a few Azure virtual machines for a pilot project.
+
+IT Support Engineer, NetCare (Jun 2020 - Dec 2021)
+- Desktop support, OS installation and network troubleshooting.
+
+SKILLS
+Windows Server, Active Directory, PowerShell, Networking basics, Azure VMs (basic), ServiceNow
+
+EDUCATION
+BCA, Calcutta University, 2020

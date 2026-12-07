@@ -1,0 +1,29 @@
+Ananya Sharma - Python Developer (Fresher)
+ananya.sharma@example.com | Hyderabad | github.com/ananya-sharma-dev
+
+SUMMARY
+Final-year Computer Science student who enjoys building small Python APIs and data tools. Looking for a graduate developer role.
+
+EDUCATION
+B.Tech Computer Science and Engineering, CBIT Hyderabad (2022 - 2026), CGPA 8.4
+
+INTERNSHIP
+Python Developer Intern, DataNest Solutions (May 2025 - Jul 2025, 3 months)
+- Built a Flask REST API with 6 endpoints to manage customer support tickets.
+- Wrote SQL queries (JOIN, GROUP BY) on PostgreSQL for a weekly ticket summary report.
+- Added pytest unit tests for the API; found and fixed 4 bugs in date handling.
+- Used Git and GitHub pull requests with code reviews from my mentor.
+
+PROJECTS
+Expense Tracker API (FastAPI, SQLite) - personal project
+- REST API to add, list and categorise expenses, with input validation using Pydantic.
+- Monthly summary endpoint built with pandas.
+
+Student Attendance Analyzer (Python, pandas, Matplotlib) - academic project
+- Read attendance CSV files, flagged students below 75% attendance and plotted trends.
+
+SKILLS
+Python (OOP, exceptions, file handling), Flask, FastAPI, SQL, PostgreSQL, SQLite, pandas, pytest, Git, GitHub, HTML basics
+
+CERTIFICATIONS
+Python for Everybody - Coursera (2024)

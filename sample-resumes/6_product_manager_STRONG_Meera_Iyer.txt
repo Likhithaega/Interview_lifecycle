@@ -1,0 +1,24 @@
+Meera Iyer - Product Manager
+meera.iyer@example.com | Bengaluru
+
+SUMMARY
+Product manager with 5 years of experience leading B2B SaaS product squads from discovery to delivery.
+
+EXPERIENCE
+Product Manager, CloudDesk (Apr 2021 - present)
+- Lead a squad of 6 engineers and 1 designer on the invoicing module of a B2B SaaS platform.
+- Ran 30+ customer interviews to reframe the late-payment problem; launched automated reminders that cut overdue invoices by 22%.
+- Own the quarterly roadmap, prioritised with RICE scoring and stakeholder reviews.
+- Write user stories with clear acceptance criteria; run sprint planning and reviews in Scrum.
+- Track adoption in Mixpanel and write basic SQL for ad-hoc questions.
+
+Associate Product Manager, ShopEase (Jul 2019 - Mar 2021)
+- Shipped the mobile wishlist feature; grew repeat purchases by 9%.
+- Ran A/B tests with GA4 and the data team.
+
+SKILLS
+Product discovery, Roadmapping, User stories, Agile/Scrum, Jira, Mixpanel, GA4, SQL (basic), Figma
+
+EDUCATION
+MBA, IIM Kozhikode, 2019
+B.Tech Computer Science, 2017

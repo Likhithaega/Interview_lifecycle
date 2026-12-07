@@ -1,0 +1,23 @@
+Priya Nair - Frontend Engineer
+priya.nair@example.com | Bengaluru
+
+SUMMARY
+Frontend engineer with 4 years of experience building responsive, accessible React + TypeScript apps.
+
+EXPERIENCE
+Frontend Engineer, RetailHub (Jun 2022 - present)
+- Built the customer checkout in React 18 and TypeScript used by 200k monthly users.
+- Replaced Redux boilerplate with React Query for server state; bundle size down 30%.
+- Improved Largest Contentful Paint from 4.1s to 1.8s with code splitting and image optimisation.
+- Fixed WCAG 2.1 AA issues across 40 screens (keyboard navigation, ARIA labels, contrast).
+- Wrote component tests with Jest and React Testing Library (75% coverage).
+
+Junior Frontend Developer, PixelCraft (Jul 2020 - May 2022)
+- Built marketing pages and dashboards with React, HTML, CSS and Sass.
+- Integrated REST APIs with loading, error and empty states.
+
+SKILLS
+React, TypeScript, JavaScript, HTML5, CSS3, Sass, React Query, Redux, Vite, Next.js, Jest, React Testing Library, Git
+
+EDUCATION
+B.E. Information Technology, VTU, 2020

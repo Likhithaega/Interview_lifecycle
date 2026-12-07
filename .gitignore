@@ -1,0 +1,16 @@
+node_modules/
+dist/
+bin/
+obj/
+__pycache__/
+*.pyc
+.vs/
+*.user
+
+# Local secrets. Keep the example file.
+.env
+.env.*
+!.env.example
+
+# Candidate records, interview video, snapshots, and identity photos.
+data/

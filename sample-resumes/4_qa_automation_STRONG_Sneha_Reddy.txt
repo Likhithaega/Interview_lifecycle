@@ -1,0 +1,23 @@
+Sneha Reddy - QA Automation Engineer
+sneha.reddy@example.com | Hyderabad
+
+SUMMARY
+QA automation engineer with 5 years of experience automating web and API testing.
+
+EXPERIENCE
+Senior QA Engineer, TravelNow (Aug 2021 - present)
+- Built a Playwright + TypeScript UI test suite (450 tests) running in Azure DevOps pipelines on every PR.
+- Automated API tests with Postman/Newman and RestSharp; caught 60+ regressions before release.
+- Wrote test plans and test cases from user stories with product owners.
+- Ran load tests with k6 for the booking API (2,000 requests/sec).
+
+QA Engineer, InsureSoft (Jun 2019 - Jul 2021)
+- Automated regression tests with Selenium WebDriver and C# (NUnit) using SpecFlow (BDD).
+- Manual and exploratory testing of Android and iOS apps.
+
+SKILLS
+Playwright, Selenium, C#, TypeScript, Java (basic), Postman, RestSharp, k6, JMeter, SpecFlow, Azure DevOps, Git
+
+EDUCATION
+B.Tech Electronics, Osmania University, 2019
+CERTIFICATION: ISTQB Foundation Level
