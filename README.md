@@ -1,5 +1,11 @@
 # AI Hiring Agent
 
+Independently developed the foundational implementation of an AI-powered recruitment and interview automation platform using Python and freely available Large Language Models (LLMs).
+
+The platform supports intelligent resume screening, candidate matching, adaptive interview questioning, automated evaluation and human-in-the-loop decision support.
+
+The foundational concept was subsequently adapted and developed collaboratively during the MOURI Tech AI.6 Hackathon using organization-provided AI tools and LLMs, where our team reached the finals.
+
 ```
 React (Vite, :5173)  ->  Python API (:5080)  ->  free LLM (OpenAI-compatible)
 ```
